@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Block admin routes
+Disallow: /admin/
+Disallow: /api/
+
+# Allow important pages
+Allow: /#servicos
+Allow: /#processo
+Allow: /#diferenciais
+Allow: /#testemunhos
+Allow: /#galeria
+Allow: /#area
+Allow: /#faq
+Allow: /#contato
+
+# Sitemap location
+Sitemap: https://happycleaning.pt/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1
